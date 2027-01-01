@@ -1,234 +1,234 @@
 [
   {
+    "name": "DWS Group",
+    "symbol": "DWS.DE",
+    "yield": 4.32,
+    "years_no_cut": 1,
+    "years_increased": 1,
+    "cagr_10y": 10.67
+  },
+  {
+    "name": "Hannover Rück",
+    "symbol": "HNR1.DE",
+    "yield": 4.16,
+    "years_no_cut": 5,
+    "years_increased": 5,
+    "cagr_10y": 10.72
+  },
+  {
     "name": "Münchener Rück",
     "symbol": "MUV2.DE",
-    "yield": 3.33,
-    "years_no_cut": 25,
-    "years_increased": 4,
-    "cagr_10y": 10.34
+    "yield": 4.0,
+    "years_no_cut": 26,
+    "years_increased": 5,
+    "cagr_10y": 12.08
+  },
+  {
+    "name": "Allianz",
+    "symbol": "ALV.DE",
+    "yield": 3.52,
+    "years_no_cut": 17,
+    "years_increased": 5,
+    "cagr_10y": 9.43
+  },
+  {
+    "name": "Deutsche Telekom",
+    "symbol": "DTE.DE",
+    "yield": 3.4,
+    "years_no_cut": 6,
+    "years_increased": 5,
+    "cagr_10y": 5.84
   },
   {
     "name": "KSB (Vorzug)",
     "symbol": "KSB3.DE",
     "yield": 3.25,
-    "years_no_cut": 4,
-    "years_increased": 4,
-    "cagr_10y": 18.61
-  },
-  {
-    "name": "DWS Group",
-    "symbol": "DWS.DE",
-    "yield": 3.17,
-    "years_no_cut": 0,
-    "years_increased": 0,
-    "cagr_10y": 5.0
-  },
-  {
-    "name": "Allianz",
-    "symbol": "ALV.DE",
-    "yield": 3.17,
-    "years_no_cut": 16,
-    "years_increased": 4,
-    "cagr_10y": 8.65
-  },
-  {
-    "name": "DHL Group",
-    "symbol": "DHL.DE",
-    "yield": 3.12,
-    "years_no_cut": 15,
-    "years_increased": 0,
-    "cagr_10y": 9.03
-  },
-  {
-    "name": "Deutsche Telekom",
-    "symbol": "DTE.DE",
-    "yield": 3.06,
     "years_no_cut": 5,
-    "years_increased": 4,
-    "cagr_10y": 5.62
+    "years_increased": 0,
+    "cagr_10y": 18.61
   },
   {
     "name": "Fuchs SE",
     "symbol": "FPE.DE",
-    "yield": 3.05,
-    "years_no_cut": 19,
-    "years_increased": 19,
-    "cagr_10y": 4.07
+    "yield": 3.21,
+    "years_no_cut": 20,
+    "years_increased": 20,
+    "cagr_10y": 3.7
   },
   {
-    "name": "Hannover Rück",
-    "symbol": "HNR1.DE",
-    "yield": 2.99,
-    "years_no_cut": 4,
-    "years_increased": 4,
-    "cagr_10y": 7.36
-  },
-  {
-    "name": "ATOSS Software",
-    "symbol": "AOF.DE",
-    "yield": 2.42,
-    "years_no_cut": 5,
-    "years_increased": 5,
-    "cagr_10y": 13.16
-  },
-  {
-    "name": "Krones",
-    "symbol": "KRN.DE",
-    "yield": 2.42,
-    "years_no_cut": 4,
-    "years_increased": 4,
-    "cagr_10y": 6.7
+    "name": "DHL Group",
+    "symbol": "DHL.DE",
+    "yield": 3.2,
+    "years_no_cut": 16,
+    "years_increased": 1,
+    "cagr_10y": 6.81
   },
   {
     "name": "Rational",
     "symbol": "RAA.DE",
-    "yield": 2.37,
-    "years_no_cut": 4,
-    "years_increased": 1,
+    "yield": 3.16,
+    "years_no_cut": 5,
+    "years_increased": 2,
     "cagr_10y": 8.01
   },
   {
-    "name": "KWS Saat",
-    "symbol": "KWS.DE",
-    "yield": 2.23,
-    "years_no_cut": 18,
-    "years_increased": 3,
-    "cagr_10y": 8.5
-  },
-  {
-    "name": "Siemens Healthineers",
-    "symbol": "SHL.DE",
-    "yield": 2.05,
-    "years_no_cut": 6,
-    "years_increased": 0,
-    "cagr_10y": 4.39
-  },
-  {
-    "name": "Siemens",
-    "symbol": "SIE.DE",
-    "yield": 1.95,
-    "years_no_cut": 4,
-    "years_increased": 4,
-    "cagr_10y": 4.5
-  },
-  {
-    "name": "Heidelberg Materials",
-    "symbol": "HEI.DE",
-    "yield": 1.93,
+    "name": "Krones",
+    "symbol": "KRN.DE",
+    "yield": 2.6,
     "years_no_cut": 5,
     "years_increased": 5,
-    "cagr_10y": 10.91
+    "cagr_10y": 6.79
+  },
+  {
+    "name": "ATOSS Software",
+    "symbol": "AOF.DE",
+    "yield": 2.59,
+    "years_no_cut": 6,
+    "years_increased": 6,
+    "cagr_10y": 25.75
   },
   {
     "name": "Talanx",
     "symbol": "TLX.DE",
-    "yield": 1.89,
-    "years_no_cut": 12,
+    "yield": 2.52,
+    "years_no_cut": 13,
+    "years_increased": 5,
+    "cagr_10y": 11.51
+  },
+  {
+    "name": "KWS Saat",
+    "symbol": "KWS.DE",
+    "yield": 2.32,
+    "years_no_cut": 19,
     "years_increased": 4,
-    "cagr_10y": 8.46
+    "cagr_10y": 8.19
+  },
+  {
+    "name": "Siemens Healthineers",
+    "symbol": "SHL.DE",
+    "yield": 2.16,
+    "years_no_cut": 7,
+    "years_increased": 1,
+    "cagr_10y": 4.15
+  },
+  {
+    "name": "Heidelberg Materials",
+    "symbol": "HEI.DE",
+    "yield": 2.1,
+    "years_no_cut": 6,
+    "years_increased": 6,
+    "cagr_10y": 9.43
+  },
+  {
+    "name": "Siemens",
+    "symbol": "SIE.DE",
+    "yield": 2.01,
+    "years_no_cut": 5,
+    "years_increased": 5,
+    "cagr_10y": 4.5
+  },
+  {
+    "name": "RWE",
+    "symbol": "RWE.DE",
+    "yield": 1.98,
+    "years_no_cut": 7,
+    "years_increased": 3,
+    "cagr_10y": 28.01
   },
   {
     "name": "Bechtle",
     "symbol": "BC8.DE",
     "yield": 1.87,
-    "years_no_cut": 24,
+    "years_no_cut": 25,
     "years_increased": 0,
-    "cagr_10y": 12.98
-  },
-  {
-    "name": "RWE",
-    "symbol": "RWE.DE",
-    "yield": 1.82,
-    "years_no_cut": 6,
-    "years_increased": 2,
-    "cagr_10y": 1.06
+    "cagr_10y": 12.12
   },
   {
     "name": "GEA Group",
     "symbol": "G1A.DE",
-    "yield": 1.6,
-    "years_no_cut": 15,
-    "years_increased": 4,
-    "cagr_10y": 4.11
+    "yield": 1.81,
+    "years_no_cut": 16,
+    "years_increased": 5,
+    "cagr_10y": 5.54
   },
   {
     "name": "Scout24",
     "symbol": "G24.DE",
-    "yield": 1.47,
-    "years_no_cut": 4,
-    "years_increased": 4,
-    "cagr_10y": 12.64
+    "yield": 1.67,
+    "years_no_cut": 5,
+    "years_increased": 5,
+    "cagr_10y": 19.58
   },
   {
     "name": "Merck",
     "symbol": "MRK.DE",
     "yield": 1.42,
-    "years_no_cut": 15,
+    "years_no_cut": 16,
     "years_increased": 0,
-    "cagr_10y": 8.57
+    "cagr_10y": 6.97
+  },
+  {
+    "name": "Rheinmetall",
+    "symbol": "RHM.DE",
+    "yield": 1.33,
+    "years_no_cut": 5,
+    "years_increased": 5,
+    "cagr_10y": 25.87
   },
   {
     "name": "Beiersdorf",
     "symbol": "BEI.DE",
     "yield": 1.32,
-    "years_no_cut": 15,
+    "years_no_cut": 16,
     "years_increased": 0,
     "cagr_10y": 4.04
   },
   {
     "name": "Deutsche Börse",
     "symbol": "DB1.DE",
-    "yield": 1.23,
-    "years_no_cut": 12,
-    "years_increased": 10,
-    "cagr_10y": 6.6
+    "yield": 1.29,
+    "years_no_cut": 13,
+    "years_increased": 11,
+    "cagr_10y": 6.66
   },
   {
     "name": "SAP",
     "symbol": "SAP.DE",
-    "yield": 1.2,
-    "years_no_cut": 2,
-    "years_increased": 2,
-    "cagr_10y": 8.26
-  },
-  {
-    "name": "Symrise",
-    "symbol": "SY1.DE",
-    "yield": 1.2,
-    "years_no_cut": 12,
-    "years_increased": 12,
-    "cagr_10y": 4.61
-  },
-  {
-    "name": "Nemetschek",
-    "symbol": "NEM.DE",
-    "yield": 0.99,
-    "years_no_cut": 15,
-    "years_increased": 12,
-    "cagr_10y": 14.19
-  },
-  {
-    "name": "Jenoptik",
-    "symbol": "JEN.DE",
-    "yield": 0.98,
-    "years_no_cut": 5,
+    "yield": 1.28,
+    "years_no_cut": 3,
     "years_increased": 3,
-    "cagr_10y": 6.26
-  },
-  {
-    "name": "Rheinmetall",
-    "symbol": "RHM.DE",
-    "yield": 0.94,
-    "years_no_cut": 4,
-    "years_increased": 4,
-    "cagr_10y": 24.84
+    "cagr_10y": 8.01
   },
   {
     "name": "Elmos Semiconductor",
     "symbol": "ELG.DE",
-    "yield": 0.85,
-    "years_no_cut": 14,
+    "yield": 1.27,
+    "years_no_cut": 15,
+    "years_increased": 5,
+    "cagr_10y": 17.55
+  },
+  {
+    "name": "Symrise",
+    "symbol": "SY1.DE",
+    "yield": 1.25,
+    "years_no_cut": 13,
+    "years_increased": 13,
+    "cagr_10y": 4.38
+  },
+  {
+    "name": "Nemetschek",
+    "symbol": "NEM.DE",
+    "yield": 1.23,
+    "years_no_cut": 16,
+    "years_increased": 13,
+    "cagr_10y": 13.55
+  },
+  {
+    "name": "Jenoptik",
+    "symbol": "JEN.DE",
+    "yield": 1.03,
+    "years_no_cut": 6,
     "years_increased": 4,
-    "cagr_10y": 13.11
+    "cagr_10y": 5.36
   }
 ]
